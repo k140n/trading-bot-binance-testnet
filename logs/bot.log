@@ -1,0 +1,48 @@
+2026-02-06 16:51:26,106 - INFO - trading_bot - Initialized Binance Futures Testnet client
+2026-02-06 16:51:26,107 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-06 16:51:26,107 - INFO - trading_bot - Creating order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-06 16:51:26,907 - ERROR - trading_bot - Error while creating order
+Traceback (most recent call last):
+  File "/home/kiran/Desktop/project/trading_bot/bot/client.py", line 26, in create_order
+    response = self.client.futures_create_order(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kiran/Desktop/project/trading_bot/venv/lib/python3.12/site-packages/binance/client.py", line 7867, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kiran/Desktop/project/trading_bot/venv/lib/python3.12/site-packages/binance/client.py", line 143, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kiran/Desktop/project/trading_bot/venv/lib/python3.12/site-packages/binance/client.py", line 106, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kiran/Desktop/project/trading_bot/venv/lib/python3.12/site-packages/binance/client.py", line 115, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-06 16:52:36,899 - INFO - trading_bot - Initialized Binance Futures Testnet client
+2026-02-06 16:52:36,899 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.005}
+2026-02-06 16:52:36,900 - INFO - trading_bot - Creating order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.005}
+2026-02-06 16:52:37,397 - INFO - trading_bot - Order response: {'orderId': 12138087514, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJa095434ef984dd0b2ec973', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.005', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770376957350}
+2026-02-06 16:53:00,736 - INFO - trading_bot - Initialized Binance Futures Testnet client
+2026-02-06 16:53:00,736 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.005, 'price': 50000.0, 'timeInForce': 'GTC'}
+2026-02-06 16:53:00,736 - INFO - trading_bot - Creating order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.005, 'price': 50000.0, 'timeInForce': 'GTC'}
+2026-02-06 16:53:01,229 - ERROR - trading_bot - Error while creating order
+Traceback (most recent call last):
+  File "/home/kiran/Desktop/project/trading_bot/bot/client.py", line 26, in create_order
+    response = self.client.futures_create_order(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kiran/Desktop/project/trading_bot/venv/lib/python3.12/site-packages/binance/client.py", line 7867, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kiran/Desktop/project/trading_bot/venv/lib/python3.12/site-packages/binance/client.py", line 143, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kiran/Desktop/project/trading_bot/venv/lib/python3.12/site-packages/binance/client.py", line 106, in _request
+    return self._handle_response(self.response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kiran/Desktop/project/trading_bot/venv/lib/python3.12/site-packages/binance/client.py", line 115, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-4024): Limit price can't be lower than 62639.96.
+2026-02-06 16:54:04,882 - INFO - trading_bot - Initialized Binance Futures Testnet client
+2026-02-06 16:54:04,883 - INFO - trading_bot - Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.005, 'price': 70000.0, 'timeInForce': 'GTC'}
+2026-02-06 16:54:04,883 - INFO - trading_bot - Creating order with params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.005, 'price': 70000.0, 'timeInForce': 'GTC'}
+2026-02-06 16:54:05,174 - INFO - trading_bot - Order response: {'orderId': 12138093781, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJc42643d5c1300ca02cdaf4', 'price': '70000.00', 'avgPrice': '0.00', 'origQty': '0.005', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1770377045127}
